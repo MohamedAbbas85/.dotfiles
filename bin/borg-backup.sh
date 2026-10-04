@@ -22,8 +22,8 @@ borg create                         \
     --compression lz4               \
     --exclude-caches                \
     ::'data-{now}'                  \
-    /media/hdd/data 		    \
-    /media/hdd/immich-app
+    /mnt/nas/data 		    \
+    /mnt/nas/immich-app
 
 backup_exit=$?
 
