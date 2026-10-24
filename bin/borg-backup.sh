@@ -22,8 +22,9 @@ borg create                         \
     --compression lz4               \
     --exclude-caches                \
     ::'data-{now}'                  \
-    /mnt/nas/data 		    \
-    /mnt/nas/immich-app
+    /mnt/nas/data 		            \
+    /mnt/nas/immich-app             \
+    /mnt/nas/paperless
 
 backup_exit=$?
 
