@@ -1,1 +1,0 @@
-ACTION=="add", SUBSYSTEM=="block", ENV{ID_PART_TABLE_UUID}=="dc57983a-8245-4c1a-ac72-06079815a66d", TAG+="systemd", ENV{SYSTEMD_WANTS}+="automatic-backup.service"
